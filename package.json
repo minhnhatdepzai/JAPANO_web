@@ -1,0 +1,32 @@
+{
+  "name": "japano-web-three-backend-games",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173 --strictPort false --clearScreen false",
+    "dev:web": "vite --host 127.0.0.1 --port 5173 --strictPort false --clearScreen false",
+    "dev:backend": "node server/index.mjs",
+    "dev:full": "concurrently \"npm run dev:backend\" \"npm run dev:web\"",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort false"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "typescript": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "three": "latest",
+    "axios": "^1.7.9",
+    "cloudinary": "^2.5.1",
+    "concurrently": "^9.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "multer": "^1.4.5-lts.2",
+    "stripe": "^17.7.0"
+  },
+  "devDependencies": {}
+}

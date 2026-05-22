@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+!.env.server.example
+.DS_Store
+server/models/*.h5
+server/models/*.tflite
